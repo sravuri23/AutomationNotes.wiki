@@ -1,4 +1,4 @@
-Introduction to BDD with cucumber for Java?
+**Introduction to BDD with cucumber for Java?**
 -	BDD (Behavior driven development) is a second-generation, outside-in, pull based, multiple-stake holder, multiple- scale, high-automation, agile methodology.
 -	It describes a cycle of interactions with well defined outputs, resulting in the delivery of working, tested software that matters. – Dan North
 -	Importance of conversations: Having conversations is more important than capturing conversations is more important than automating conversations. – Liz keogh
@@ -34,7 +34,7 @@ Gherkin
 
 
 
-What is Junit and TestNg?
+**What is Junit and TestNg?**
 Both TestNG and Junit are testing framework used for unit testing. TestNG is similar to Junit. Few more functionalities are added to it that makes TestNG more powerful than Junit.
 TestNG is a testing framework inspired by jUnit and NUnit.
 Both Junit and TestNg uses annotations and almost all the annotations looks similar. TestNG uses @BeforeMethod, @AfterMethod similar to @Before, @After in Junit4.
@@ -69,7 +69,7 @@ TestNG uses xml to bundle all tests at one place. Below xml describes use of sui
 </suite>
 
 
-What is the purpose of automation?
+**What is the purpose of automation?**
 To reduce the execution effort, to do the regression test
 Why we need automation framework?
 Automation framework is a set of best practices and guidelines/rules that works well for your automation and makes your automation 
@@ -104,7 +104,7 @@ getTitle()
 	Each service/functionality is offered by a webpage is represented by a method in the respective page class
 	We will be having our tests calling these methods by creating objects of page classes
 
-Why you should use page objects Framework? Advantages?
+**Why you should use page objects Framework? Advantages?**
 •	There is a single page class for the services or functionality offered by the page rather than having the code for these services scattered throughout the tests
 •	There is a clear specification between
 	Test code like test steps and assertions
@@ -120,7 +120,7 @@ What are Framework Guidelines:
 	E.G. LoginAs method returns Welcome page object
 •	We write framework only once and but we write multiple tests using the framework. So make  sure framework is making tests easy to write.
 
-What is cucumber?
+**What is cucumber?**
 Cucumber is one of the tools that implements BDD
 
 What is POM? (Page object Model)
@@ -136,7 +136,7 @@ What are the Advantages of page object?
 •	Test cases are easy to understand
 •	Methods are used as positive and negative since verification are separated from method
 
-Interview question:
+**Interview question:**
 Explain framework components:
 -	Automation Project name E.G. Audi store project
 -	We need to create folder and inside folder we create packages
@@ -194,7 +194,7 @@ e.g. Loginpage.java, p1. Java, p2 .java
 
 
 
-Module-1: 
+**Module-1: **
 
 Core java 
 Datatypes Mostly used in Selenium:
@@ -224,7 +224,7 @@ Conditional operators: This will be used on if conditions
 
 
 
-Module-2
+**Module-2**
 Loops:
 While loop disadvantage:
 If we do not give increment or decrement operator. It will be stuck in infinite loop. It keeps printing the same value again.
@@ -304,7 +304,7 @@ In an object array we can store multiple data types. When working with selenium 
 		ar[3]="true";
 		ar[4]=34.44;
 				
-Methods/Functions:  
+**Methods/Functions: ** 
 We want to allow consumers of our objects to still be able to see the value, even if they can't change it. So how do we let them get the value then, you ask? Well the answer is we build a method that exposes a value. Well we have used system.out.println is itself a method. 
 Now remember what I said that developers modelling the real world objects focus on two main characteristics which are state and behaviour. 
 It is an independent small unit of execution. 
@@ -360,7 +360,7 @@ Instance methods are the methods which act on the instance variables of the clas
 
 
 
-Module-3
+**Module-3**
 What is an object?
 Objects and software allow us to express and model things that we have and use in real life. Programmers have discovered that all real-world objects share 2 important characteristics they have state and behaviour. By creating an object in code that maintains its own state and presents its behaviour for usage. It allows you to hide how things are actually working from users of your object. A great example of this is a ring that has some state is it on or off what station is it? [MUSIC] And it also has some behaviour that it exposes to the use for the power on change the station. How does it actually work? I have no idea. It's inner workings are hidden from me but its behaviour is exposed and I can manipulate the state that allows me to change. 
 There are little toys that serves candy when you flip back their head. They usually have different character heads on them and they're collector's items, like the one from Star Wars, the hero, Yoda. So, let's see, it definitely has some state. Is it empty? Nope. How many are in there? It looks like there's about ten. There's also some behaviour, right. Namely its job dispense when we do this. It changes the state of the Pez dispenser. Now there are ten and now there's nine and it can also be loaded like I could add more peasant here and would also change state. Come to think of it. All Pez dispensers kind of work the same. They just have different character heads. If we imagine the factory where these are made. I bet there is some sort of master blueprint of the Pez dispenser that is use to create each one of these. And then customizes the character for each one that comes through. This blueprint used to create objects in Java is called a class. (Source Treehouse)
